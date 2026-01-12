@@ -45,18 +45,26 @@
 // let
 
 function sum() {
-    let sum = firstNumber.value + secondNumber.value;
+    let firstNumber = Number(document.getElementById("firstNumber").value)
+    let secondNumber = Number(document.getElementById("secondNumber").value)
+    let sum = firstNumber + secondNumber;
     answer.value = sum
 }
 function difference() {
-    let difference = firstNumber.value - secondNumber.value;
+     let firstNumber = Number(document.getElementById("firstNumber").value)
+    let secondNumber = Number(document.getElementById("secondNumber").value)
+    let difference = firstNumber - secondNumber;
     answer.value = difference
 }
 function product() {
-    let product = firstNumber.value * secondNumber.value;
+     let firstNumber = Number(document.getElementById("firstNumber").value)
+    let secondNumber = Number(document.getElementById("secondNumber").value)
+    let product = firstNumber * secondNumber;
     answer.value = product
 }
 function quotient() {
-    let quotient = firstNumber.value / secondNumber.value;
+     let firstNumber = Number(document.getElementById("firstNumber").value)
+    let secondNumber = Number(document.getElementById("secondNumber").value)
+    let quotient = firstNumber / secondNumber;
     answer.value = quotient
 }
